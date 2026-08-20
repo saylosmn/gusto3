@@ -1,0 +1,5096 @@
+{
+  "settings": [
+    {
+      "key": "brandName",
+      "branchId": null,
+      "value": "Gusto",
+      "translations": {}
+    },
+    {
+      "key": "tagline",
+      "branchId": null,
+      "needsSignoff": true,
+      "translations": {
+        "mn": "таны сонголт амттай байх болно",
+        "en": "your choice will be delicious",
+        "ru": "ваш выбор будет вкусным",
+        "zh": "你的选择一定美味",
+        "ko": "당신의 선택은 맛있을 겁니다",
+        "ja": "あなたの選択はきっとおいしい"
+      }
+    },
+    {
+      "key": "positioning",
+      "branchId": null,
+      "translations": {
+        "mn": "Нэг нэр, гурван танхим — ажлын өдрийн үдийн хоолноос 12 давхрын оройн зоог хүртэл.",
+        "en": "One name, three rooms — from a weekday lunch to a twelfth-floor dinner.",
+        "ru": "",
+        "zh": "",
+        "ko": "",
+        "ja": ""
+      }
+    },
+    {
+      "key": "social.instagram",
+      "branchId": null,
+      "value": "https://instagram.com/gusto_mongolia",
+      "translations": {}
+    },
+    {
+      "key": "social.facebook",
+      "branchId": null,
+      "value": "https://facebook.com/gusto.mongolia",
+      "translations": {}
+    },
+    {
+      "key": "phone",
+      "branchId": null,
+      "value": "+976 7733 6969",
+      "translations": {}
+    }
+  ],
+  "branches": [
+    {
+      "id": "br-seoul-street",
+      "slug": "seoul-street",
+      "phone": "+976 7733 6969",
+      "email": "",
+      "lat": 47.9137,
+      "lng": 106.921,
+      "googlePlaceId": "",
+      "googleRating": 4.2,
+      "googleReviewCount": 348,
+      "priceRangeMin": 30000,
+      "priceRangeMax": 60000,
+      "accent": "#2F5D4B",
+      "roleKey": "flagship",
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "isActive": true,
+      "isDeleted": false,
+      "isDefault": true,
+      "sortOrder": 1,
+      "needsVerification": true,
+      "translations": {
+        "name": {
+          "mn": "Gusto Сөүлийн гудамж",
+          "en": "Gusto Seoul Street",
+          "ru": "Gusto Сеул Стрит",
+          "zh": "Gusto 首尔街店",
+          "ko": "구스토 서울거리점",
+          "ja": "グスト ソウルストリート店"
+        },
+        "address": {
+          "mn": "Сөүлийн гудамж 48/14, 6-р хороолол, СБД 4-р хороо, Улаанбаатар",
+          "en": "Seoul St 48/14, 6th Micro District, SBD 4th khoroo, Ulaanbaatar",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "directionsNote": {
+          "mn": "6-р хороолол, Сөүлийн гудамжны уулзвар орчим.",
+          "en": "6th Micro District, near the Seoul Street junction.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Манай тэргүүлэх салбар Сөүлийн гудамжинд — өдөр тутмын хоол, галд шарсан пицца.",
+          "en": "Our flagship on Seoul Street — everyday dining, wood-fired pizza and the busiest room in the group.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "br-white-gate",
+      "slug": "white-gate",
+      "phone": "+976 7733 6969",
+      "email": "",
+      "lat": 47.9185,
+      "lng": 106.905,
+      "googlePlaceId": "",
+      "googleRating": 3.8,
+      "googleReviewCount": 34,
+      "priceRangeMin": null,
+      "priceRangeMax": null,
+      "accent": "#A9812B",
+      "roleKey": "daytime",
+      "imageUrl": "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "isActive": true,
+      "isDeleted": false,
+      "isDefault": false,
+      "sortOrder": 2,
+      "needsVerification": true,
+      "translations": {
+        "name": {
+          "mn": "Gusto Цагаан хаалга",
+          "en": "Gusto White Gate",
+          "ru": "Gusto Уайт Гейт",
+          "zh": "Gusto 白门店",
+          "ko": "구스토 화이트게이트점",
+          "ja": "グスト ホワイトゲート店"
+        },
+        "address": {
+          "mn": "Чингис хааны өргөн чөлөө 31, 2 давхар, Цагаан хаалга төв, Үйлдвэр, Улаанбаатар 17042",
+          "en": "Chinggis Khan Ave 31, 2nd floor, White Gate Center, Üildver, Ulaanbaatar 17042",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "directionsNote": {
+          "mn": "Цагаан хаалга төвийн 2 давхарт.",
+          "en": "2nd floor of White Gate Center.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Чингис хааны өргөн чөлөөн дэх гэрэлтэй өдрийн танхим — үдийн хоол, кофе, хурдан хоол.",
+          "en": "A bright daytime room on Chinggis Khan Avenue — lunch, coffee and quick plates.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "br-tenger",
+      "slug": "tenger",
+      "phone": "+976 7733 6969",
+      "email": "",
+      "lat": 47.905,
+      "lng": 106.879,
+      "googlePlaceId": "",
+      "googleRating": 4.5,
+      "googleReviewCount": 34,
+      "priceRangeMin": 100000,
+      "priceRangeMax": null,
+      "accent": "#5A1B2E",
+      "roleKey": "finedining",
+      "imageUrl": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "isActive": true,
+      "isDeleted": false,
+      "isDefault": false,
+      "sortOrder": 3,
+      "needsVerification": true,
+      "translations": {
+        "name": {
+          "mn": "Gusto Тэнгэр",
+          "en": "Gusto Tenger",
+          "ru": "Gusto Тэнгэр",
+          "zh": "Gusto 腾格里店",
+          "ko": "구스토 텡게르점",
+          "ja": "グスト テンゲル店"
+        },
+        "address": {
+          "mn": "Тэнгэр цогцолбор, 12 давхар, 23-р хороо, Улаанбаатар",
+          "en": "Tenger Complex, Level 12, 23rd khoroo, Ulaanbaatar",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "directionsNote": {
+          "mn": "Тэнгэр цогцолборын 12 давхар — шуурхай цахилгаан шатаар.",
+          "en": "Level 12, Tenger Complex — take the express lift.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "12 давхар дахь тансаг зоог — гоёмсог тавиур, дарсны үйлчилгээ.",
+          "en": "Fine dining on the twelfth floor — plated presentation, wine service and the city below.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    }
+  ],
+  "openingHours": [
+    {
+      "id": "oh-s0",
+      "branchId": "br-seoul-street",
+      "weekday": 0,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s1",
+      "branchId": "br-seoul-street",
+      "weekday": 1,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s2",
+      "branchId": "br-seoul-street",
+      "weekday": 2,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s3",
+      "branchId": "br-seoul-street",
+      "weekday": 3,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s4",
+      "branchId": "br-seoul-street",
+      "weekday": 4,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s5",
+      "branchId": "br-seoul-street",
+      "weekday": 5,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-s6",
+      "branchId": "br-seoul-street",
+      "weekday": 6,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w0",
+      "branchId": "br-white-gate",
+      "weekday": 0,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w1",
+      "branchId": "br-white-gate",
+      "weekday": 1,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w2",
+      "branchId": "br-white-gate",
+      "weekday": 2,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w3",
+      "branchId": "br-white-gate",
+      "weekday": 3,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w4",
+      "branchId": "br-white-gate",
+      "weekday": 4,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w5",
+      "branchId": "br-white-gate",
+      "weekday": 5,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    },
+    {
+      "id": "oh-w6",
+      "branchId": "br-white-gate",
+      "weekday": 6,
+      "opensAt": "09:00",
+      "closesAt": null,
+      "shift": "all"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c-salad",
+      "slug": "salad",
+      "section": "italian",
+      "sortOrder": 1,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Салат",
+          "en": "Salads",
+          "ru": "Салаты",
+          "zh": "沙拉",
+          "ko": "샐러드",
+          "ja": "サラダ"
+        }
+      }
+    },
+    {
+      "id": "c-snack",
+      "slug": "snack",
+      "section": "italian",
+      "sortOrder": 2,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Зууш",
+          "en": "Snacks",
+          "ru": "Закуски",
+          "zh": "小食",
+          "ko": "스낵",
+          "ja": "スナック"
+        }
+      }
+    },
+    {
+      "id": "c-cream-soup",
+      "slug": "cream-soup",
+      "section": "italian",
+      "sortOrder": 3,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Цөцгийн шөл",
+          "en": "Cream Soups",
+          "ru": "Крем-супы",
+          "zh": "奶油汤",
+          "ko": "크림 수프",
+          "ja": "クリームスープ"
+        }
+      }
+    },
+    {
+      "id": "c-italian-soup",
+      "slug": "italian-soup",
+      "section": "italian",
+      "sortOrder": 4,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Италийн шөл",
+          "en": "Italian Soups",
+          "ru": "Итальянские супы",
+          "zh": "意式汤",
+          "ko": "이탈리안 수프",
+          "ja": "イタリアンスープ"
+        }
+      }
+    },
+    {
+      "id": "c-pasta",
+      "slug": "pasta",
+      "section": "italian",
+      "sortOrder": 5,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Паста",
+          "en": "Pasta",
+          "ru": "Паста",
+          "zh": "意面",
+          "ko": "파스타",
+          "ja": "パスタ"
+        }
+      }
+    },
+    {
+      "id": "c-pizza",
+      "slug": "pizza",
+      "section": "italian",
+      "sortOrder": 6,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Пицца",
+          "en": "Pizza",
+          "ru": "Пицца",
+          "zh": "披萨",
+          "ko": "피자",
+          "ja": "ピザ"
+        }
+      }
+    },
+    {
+      "id": "c-steak",
+      "slug": "steak",
+      "section": "italian",
+      "sortOrder": 7,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Стейк",
+          "en": "Steak",
+          "ru": "Стейк",
+          "zh": "牛排",
+          "ko": "스테이크",
+          "ja": "ステーキ"
+        }
+      }
+    },
+    {
+      "id": "c-main-course",
+      "slug": "main-course",
+      "section": "italian",
+      "sortOrder": 8,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Үндсэн хоол",
+          "en": "Main Course",
+          "ru": "Основные блюда",
+          "zh": "主菜",
+          "ko": "메인 요리",
+          "ja": "メイン"
+        }
+      }
+    },
+    {
+      "id": "c-mongolian-soup",
+      "slug": "mongolian-soup",
+      "section": "mongolian",
+      "sortOrder": 9,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Монгол шөл",
+          "en": "Mongolian Soups",
+          "ru": "Монгольские супы",
+          "zh": "蒙古汤",
+          "ko": "몽골 수프",
+          "ja": "モンゴルスープ"
+        }
+      }
+    },
+    {
+      "id": "c-mongolian-asian",
+      "slug": "mongolian-asian",
+      "section": "mongolian",
+      "sortOrder": 10,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Монгол ба Ази",
+          "en": "Mongolian & Asian",
+          "ru": "Монголия и Азия",
+          "zh": "蒙古与亚洲",
+          "ko": "몽골 & 아시아",
+          "ja": "モンゴル＆アジア"
+        }
+      }
+    },
+    {
+      "id": "c-share-food",
+      "slug": "share-food",
+      "section": "mongolian",
+      "sortOrder": 11,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Хамтдаа хуваалцах",
+          "en": "Share Food",
+          "ru": "Блюда на компанию",
+          "zh": "分享餐",
+          "ko": "셰어 푸드",
+          "ja": "シェアフード"
+        }
+      }
+    },
+    {
+      "id": "c-kids",
+      "slug": "kids",
+      "section": "italian",
+      "sortOrder": 12,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Бяцхан ноёдод",
+          "en": "Food for Little Bosses",
+          "ru": "Детское меню",
+          "zh": "儿童餐",
+          "ko": "키즈 메뉴",
+          "ja": "キッズメニュー"
+        }
+      }
+    },
+    {
+      "id": "c-dessert",
+      "slug": "dessert",
+      "section": "italian",
+      "sortOrder": 13,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Амтлаг — Десерт",
+          "en": "Dolci — Dessert",
+          "ru": "Десерты",
+          "zh": "甜点",
+          "ko": "디저트",
+          "ja": "デザート"
+        }
+      }
+    },
+    {
+      "id": "c-wine-bar",
+      "slug": "wine-bar",
+      "section": "bar",
+      "sortOrder": 14,
+      "isActive": true,
+      "translations": {
+        "name": {
+          "mn": "Дарс ба бар",
+          "en": "Wine & Bar",
+          "ru": "Вино и бар",
+          "zh": "葡萄酒与酒吧",
+          "ko": "와인 & 바",
+          "ja": "ワインとバー"
+        }
+      }
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "mi-greek-salad",
+      "categoryId": "c-salad",
+      "basePrice": 29900,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 291,
+      "imageUrl": "/menu/greek-salad.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Greek Salad",
+          "en": "Greek Salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Өргөст хэмх, улаан лооль, фитаки бяслаг, дрессинг сүмс",
+          "en": "Cucumber, tomato, feta cheese, house dressing",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-soba-thai-salad",
+      "categoryId": "c-salad",
+      "basePrice": 34900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 497,
+      "imageUrl": "/menu/soba-thai-salad.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Soba Thai Salad",
+          "en": "Soba Thai Salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ил гал дээр шарсан гол мах, соба гоймон, бууцай, чинжүү, тай сүмс",
+          "en": "Flame-grilled beef tenderloin, soba noodles, greens, peppers, Thai sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-caeser-salad",
+      "categoryId": "c-salad",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 328,
+      "imageUrl": "/menu/caeser-salad.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Caeser Salad",
+          "en": "Caeser Salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахианы цээж мах, айсберг, бууцай, мини лооль, бяслаг, гичний сүмс",
+          "en": "Chicken breast, iceberg, greens, mini tomato, cheese, mustard dressing",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-mista-verde",
+      "categoryId": "c-salad",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 300,
+      "imageUrl": "/menu/mista-verde.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Mista Verde",
+          "en": "Mista Verde",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Айсберг, хүрэн шош, хушганы самар, авокадо",
+          "en": "Iceberg, kidney beans, walnuts, avocado",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tonno-salad",
+      "categoryId": "c-salad",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 523,
+      "imageUrl": "/menu/tonno-salad.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tonno Salad",
+          "en": "Tonno Salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Туна, айсберг навч, мини лооль, маяо сүмс",
+          "en": "Tuna, iceberg leaves, mini tomato, mayo dressing",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-al-alio",
+      "categoryId": "c-snack",
+      "basePrice": 20900,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 690,
+      "imageUrl": "/menu/al-alio.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Al Alio",
+          "en": "Al Alio",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бяслаг сармистай талх",
+          "en": "Garlic cheese bread",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-beef-tongue-snack",
+      "categoryId": "c-snack",
+      "basePrice": 33900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 316,
+      "imageUrl": "/menu/beef-tongue-snack.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Beef Tongue Snack",
+          "en": "Beef Tongue Snack",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн хэл, салса",
+          "en": "Beef tongue, salsa",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-bruschetta",
+      "categoryId": "c-snack",
+      "basePrice": 20900,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 408,
+      "imageUrl": "/menu/bruschetta.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 20900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Bruschetta",
+          "en": "Bruschetta",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Салса, амталж шарсан талх, сармис, яншуй",
+          "en": "Salsa, seasoned toast, garlic, cilantro",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-gusto-roll",
+      "categoryId": "c-snack",
+      "basePrice": 29900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 775,
+      "imageUrl": "/menu/gusto-roll.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Gusto Roll",
+          "en": "Gusto Roll",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Блинчик, бологнез мах, бекон",
+          "en": "Crêpe roll, bolognese, bacon",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fritte",
+      "categoryId": "c-snack",
+      "basePrice": 19900,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 718,
+      "imageUrl": "/menu/fritte.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 19900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 19900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 19900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Fritte",
+          "en": "Fritte",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Шарсан төмс",
+          "en": "French fries",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-pollo-fritto",
+      "categoryId": "c-snack",
+      "basePrice": 29900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": 677,
+      "imageUrl": "/menu/pollo-fritto.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Pollo Fritto",
+          "en": "Pollo Fritto",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гялалзуулж шарсан тахианы далавч, шинэ ногооны салат, пассион жимсний сүмс",
+          "en": "Glazed fried chicken wings, fresh salad, passion fruit sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-chicken-soup",
+      "categoryId": "c-cream-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 259,
+      "imageUrl": "/menu/chicken-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Chicken Soup",
+          "en": "Chicken Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "",
+          "en": "",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-pumpkin-soup",
+      "categoryId": "c-cream-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 154,
+      "imageUrl": "/menu/pumpkin-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Pumpkin Soup",
+          "en": "Pumpkin Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "",
+          "en": "",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-broccoli-soup",
+      "categoryId": "c-cream-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 121,
+      "imageUrl": "/menu/broccoli-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Broccoli Soup",
+          "en": "Broccoli Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "",
+          "en": "",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-mushroom-soup",
+      "categoryId": "c-cream-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 128,
+      "imageUrl": "/menu/mushroom-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Mushroom Soup",
+          "en": "Mushroom Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "",
+          "en": "",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-zuppa-di-pesce",
+      "categoryId": "c-italian-soup",
+      "basePrice": 39900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 363,
+      "imageUrl": "/menu/zuppa-di-pesce.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Zuppa di Pesce",
+          "en": "Zuppa di Pesce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Салмон, амтат чинжүү, цагаан вино болон улаан лоолийн нухашаар амталсан шөл",
+          "en": "Salmon, sweet peppers, white wine and tomato broth",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-polpette",
+      "categoryId": "c-italian-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 399,
+      "imageUrl": "/menu/polpette.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Polpette",
+          "en": "Polpette",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ясны шөл, бөөрөнхий мах, вандуй, чинцай",
+          "en": "Bone broth, meatballs, peas, celery",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-zuppa-di-pollo",
+      "categoryId": "c-italian-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 426,
+      "imageUrl": "/menu/zuppa-di-pollo.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Zuppa di Pollo",
+          "en": "Zuppa di Pollo",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахианы мах, мөөг, цөцгий, халуун чинжүү",
+          "en": "Chicken, mushrooms, cream, chilli",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-gnocchi-verdi",
+      "categoryId": "c-italian-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 451,
+      "imageUrl": "/menu/gnocchi-verdi.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Gnocchi Verdi",
+          "en": "Gnocchi Verdi",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бяслагтай ногоотой банш, ясны шөл, үхрийн мах",
+          "en": "Cheese and greens dumplings, bone broth, beef",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tortellini-in-brodo",
+      "categoryId": "c-italian-soup",
+      "basePrice": 26900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 354,
+      "imageUrl": "/menu/tortellini-in-brodo.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 26900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tortellini in Brodo",
+          "en": "Tortellini in Brodo",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ясны шөл, Италийн уламжлалт равиоли банш, өндөг",
+          "en": "Bone broth, traditional Italian ravioli, egg",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-egg-soup",
+      "categoryId": "c-italian-soup",
+      "basePrice": 23900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": 189,
+      "imageUrl": "/menu/egg-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 23900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 23900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 23900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Egg Soup",
+          "en": "Egg Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Өндөг, улаан лооль, напали соус",
+          "en": "Egg, tomato, Napoli sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-lasagna",
+      "categoryId": "c-pasta",
+      "basePrice": 35900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 1355,
+      "imageUrl": "/menu/lasagna.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 35900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 35900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 35900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Lasagna",
+          "en": "Lasagna",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, гар аргаар хийсэн ногоон гоймон, уламжлалт бешамель соус",
+          "en": "Beef, handmade green pasta, traditional béchamel",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-carbonara",
+      "categoryId": "c-pasta",
+      "basePrice": 39900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 839,
+      "imageUrl": "/menu/carbonara.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Carbonara",
+          "en": "Carbonara",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гахайн утсан мах, бор мөөг, сүүн крем",
+          "en": "Bacon, brown mushrooms, cream",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-arrabbiata",
+      "categoryId": "c-pasta",
+      "basePrice": 33900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 662,
+      "imageUrl": "/menu/arrabbiata.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Arrabbiata",
+          "en": "Arrabbiata",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гахайн утсан мах, тамын халуун пенне",
+          "en": "Bacon, fiery hot penne",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-bolognese",
+      "categoryId": "c-pasta",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 814,
+      "imageUrl": "/menu/bolognese.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Bolognese",
+          "en": "Bolognese",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бологнез мах, гоймон",
+          "en": "Bolognese meat sauce, pasta",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tagliatelle-verdi",
+      "categoryId": "c-pasta",
+      "basePrice": 38900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 491,
+      "imageUrl": "/menu/tagliatelle-verdi.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tagliatelle Verdi",
+          "en": "Tagliatelle Verdi",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гар аргаар бэлдсэн ногоон гоймон, бууцай, мөөг",
+          "en": "Handmade green tagliatelle, greens, mushrooms",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tag-alfredo",
+      "categoryId": "c-pasta",
+      "basePrice": 34900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": 502,
+      "imageUrl": "/menu/tag-alfredo.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 34900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tag Alfredo",
+          "en": "Tag Alfredo",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гар аргаар бэлдсэн таглиателле гоймон, яншуй, сармис",
+          "en": "Handmade tagliatelle, cilantro, garlic",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-pasta-fresca",
+      "categoryId": "c-pasta",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 7,
+      "kcal": 665,
+      "imageUrl": "/menu/pasta-fresca.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Pasta Fresca",
+          "en": "Pasta Fresca",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гар аргаар хийсэн гоймон, үхрийн гол мах",
+          "en": "Handmade pasta, beef tenderloin",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-penne-al-tonno",
+      "categoryId": "c-pasta",
+      "basePrice": 36900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 8,
+      "kcal": 586,
+      "imageUrl": "/menu/penne-al-tonno.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Penne al Tonno",
+          "en": "Penne al Tonno",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Туна загас, мөөг, улаан лооль, цагаан виноны сүмс",
+          "en": "Tuna, mushrooms, tomato, white wine sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-ravioli-ai-4-formaggi",
+      "categoryId": "c-pasta",
+      "basePrice": 46900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 9,
+      "kcal": 988,
+      "imageUrl": "/menu/ravioli-ai-4-formaggi.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 46900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 46900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 46900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Ravioli ai 4 Formaggi",
+          "en": "Ravioli ai 4 Formaggi",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Дөрвөн төрлийн бяслаг, гахайн утсан мах, равиоли",
+          "en": "Four cheeses, bacon, ravioli",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-kids-meatballs",
+      "categoryId": "c-kids",
+      "basePrice": 36900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 663,
+      "imageUrl": "/menu/kids-meatballs.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Уургаар баялаг бөөрөнхий мах",
+          "en": "Protein-rich Meatballs",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Крем сүмстэй бөөрөнхий мах, тахианы зутан шөл, шинэхэн жимс",
+          "en": "Meatballs in cream sauce, chicken cream soup, fresh fruit",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-kids-golden-balls",
+      "categoryId": "c-kids",
+      "basePrice": 36900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 367,
+      "imageUrl": "/menu/kids-golden-balls.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Алтан бөмбөлөг",
+          "en": "Golden Balls",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бяслагтай тахиан махан бөмбөлөг, брокколины крем шөл, шинэхэн жимс",
+          "en": "Cheese-filled chicken balls, broccoli cream soup, fresh fruit",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-kids-mini-pizza",
+      "categoryId": "c-kids",
+      "basePrice": 36900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 455,
+      "imageUrl": "/menu/kids-mini-pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Мини пицца",
+          "en": "Mini Pizza",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Хавай пицца, тахианы мах луувантай банштай шөл, шинэхэн жимс",
+          "en": "Hawaiian pizza, chicken and carrot dumpling soup, fresh fruit",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fried-dumpling-soup",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 30900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 720,
+      "imageUrl": "/menu/fried-dumpling-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Шарсан банштай хар шөл",
+          "en": "Fried Dumpling Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, ясны шөл, шарсан банш",
+          "en": "Beef, bone broth, fried dumplings",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-khalkh-soup",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 738,
+      "imageUrl": "/menu/khalkh-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Халх шөл",
+          "en": "Khalkha Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, ясны шөл, хонины хавирга, тасалсан гурил",
+          "en": "Beef, bone broth, lamb ribs, hand-cut noodles",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-khuushuur-soup",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 33900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 759,
+      "imageUrl": "/menu/khuushuur-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 33900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Хуушууртай хар шөл",
+          "en": "Khuushuur & Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ясны шөл, үхрийн мах",
+          "en": "Bone broth, beef",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-bituu-shol",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 468,
+      "imageUrl": "/menu/bituu-shol.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Битүү шөл",
+          "en": "Dough-sealed Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, ясны шөл, гурил",
+          "en": "Beef, bone broth, dough",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-guriltai-shol",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 457,
+      "imageUrl": "/menu/guriltai-shol.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Гурилтай шөл",
+          "en": "Noodle Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ясны шөл, үхрийн мах, уламжлалт аргаар бэлдсэн гурил",
+          "en": "Bone broth, beef, traditional hand-made noodles",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-baavar-tsai",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 39900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": 1109,
+      "imageUrl": "/menu/baavar-tsai.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Баавар цай",
+          "en": "National Dumpling Tea",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Банш, үхрийн мах, үхрийн борц, хавирга, сүүл, будаа, шар тос",
+          "en": "Dumplings, beef, dried beef, ribs, fat tail, rice, ghee",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-borts-soup",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 7,
+      "kcal": 448,
+      "imageUrl": "/menu/borts-soup.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Борцтой шөл",
+          "en": "Jerky Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн борц, ясны шөл, тасалсан гурил",
+          "en": "Dried beef, bone broth, hand-cut noodles",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-bantan",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 25900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 8,
+      "kcal": 534,
+      "imageUrl": "/menu/bantan.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 25900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 25900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 25900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Бантан",
+          "en": "Bantan",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гар аргаар татсан үхрийн мах, ясны шөл, багсарсан гурил",
+          "en": "Hand-pulled beef, bone broth, flour dumpling grains",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-bintei-khar-shol",
+      "categoryId": "c-mongolian-soup",
+      "basePrice": 28900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 9,
+      "kcal": 609,
+      "imageUrl": "/menu/bintei-khar-shol.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 28900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Бинтэй хар шөл",
+          "en": "Pancake Soup",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, ясны шөл, бин",
+          "en": "Beef, bone broth, pancake",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fried-beef",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 59900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 1131,
+      "imageUrl": "/menu/fried-beef.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Үхрийн шарсан мах",
+          "en": "Fried Beef",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн сээрний мах, амталсан будаа, шинэ ногооны салат",
+          "en": "Beef sirloin, seasoned rice, fresh salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-cheese-chicken",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 48900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 1810,
+      "imageUrl": "/menu/cheese-chicken.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 48900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 48900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 48900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Бяслагтай тахиа",
+          "en": "Cheese Chicken (1-2 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гуяны мах, дог, халуун ногооны сүмс, бяслаг",
+          "en": "Chicken thigh, rice cake, spicy sauce, cheese",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-asia-spicy-beef",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 49900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 949,
+      "imageUrl": "/menu/asia-spicy-beef.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 49900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 49900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 49900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Ази нарийн мах",
+          "en": "Asia Spicy Beef",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, лууван, халуун чинжүү",
+          "en": "Beef, carrot, hot pepper",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fried-horse-meat",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 30900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 849,
+      "imageUrl": "/menu/fried-horse-meat.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 30900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Адууны шарсан мах",
+          "en": "Fried Horse Meat",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Адууны мах, хонины сүүл, ногооны хачир",
+          "en": "Horse meat, lamb fat tail, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-sweet-spicy-chicken",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 44900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 1900,
+      "imageUrl": "/menu/sweet-spicy-chicken.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Чихэрлэг тахиа",
+          "en": "Sweet Spicy Chicken",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гуяны мах, чихэрлэг халуун ногоотой сүмс, будаа",
+          "en": "Chicken thigh, sweet chilli sauce, rice",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fried-lamb-ribs",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 36900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": 1600,
+      "imageUrl": "/menu/fried-lamb-ribs.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Хонины шарсан хавирга",
+          "en": "Fried Lamb Ribs",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Шарсан хавирга, амталсан будаа, ногооны хачир",
+          "en": "Fried ribs, seasoned rice, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tsuivan",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 38900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 7,
+      "kcal": 1220,
+      "imageUrl": "/menu/tsuivan.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Цуйван",
+          "en": "Tsuivan",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, бүхэл үрийн гурил, хонины сүүл, чинжүү",
+          "en": "Beef, whole-grain noodles, lamb fat tail, peppers",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-buuz",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 36900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 8,
+      "kcal": 849,
+      "imageUrl": "/menu/buuz.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 36900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Бууз",
+          "en": "Buuz",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гараар татсан үхрийн махтай",
+          "en": "Hand-pulled beef filling",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-khuushuur",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 38900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 9,
+      "kcal": 1452,
+      "imageUrl": "/menu/khuushuur.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Хуушуур",
+          "en": "Khuushuur",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гараар татсан үхрийн махтай",
+          "en": "Hand-pulled beef filling",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-cashew-beef",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 59900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 10,
+      "kcal": 1200,
+      "imageUrl": "/menu/cashew-beef.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Самартай үхрийн мах",
+          "en": "Spicy Beef Cashew Stir Fry (1-2 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн гол мах, кешү самартай ази маягийн хуурга",
+          "en": "Beef tenderloin, Asian-style cashew stir fry",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-fried-liver",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 29900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 11,
+      "kcal": 952,
+      "imageUrl": "/menu/fried-liver.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 29900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Шарсан элэг",
+          "en": "Fried Liver",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн элэг, хонины сүүл, амталсан будаа",
+          "en": "Beef liver, lamb fat tail, seasoned rice",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-braised-beef",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 39900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 12,
+      "kcal": 996,
+      "imageUrl": "/menu/braised-beef.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 39900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Үхрийн жигнэсэн мах",
+          "en": "Braised Beef",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Өвчүүний мах, амталсан будаа, ногооны хачир",
+          "en": "Brisket, seasoned rice, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-meat-ball",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 32900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 13,
+      "kcal": 738,
+      "imageUrl": "/menu/meat-ball.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Амтлаг бөөрөнхий мах",
+          "en": "Meat Ball",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн мах, ногоо, амталсан будаа",
+          "en": "Beef, vegetables, seasoned rice",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-butter-khuushuur",
+      "categoryId": "c-mongolian-asian",
+      "basePrice": 79900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 14,
+      "kcal": 2716,
+      "imageUrl": "/menu/butter-khuushuur.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Шар тостой хуушуур",
+          "en": "Ghee Khuushuur",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гараар татсан үхрийн махтай, Монгол шар тосонд шарсан мини хуушуур",
+          "en": "Mini khuushuur with hand-pulled beef, fried in Mongolian ghee",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-pork-ribs",
+      "categoryId": "c-steak",
+      "basePrice": 55900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 1041,
+      "imageUrl": "/menu/pork-ribs.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 55900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 55900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 55900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Pork Ribs",
+          "en": "Pork Ribs",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Гриллдэж шарсан хавирга, хар перецний сүмс, ногооны хачиртай",
+          "en": "Grilled ribs, black pepper sauce, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-beef-steak",
+      "categoryId": "c-steak",
+      "basePrice": 66900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 950,
+      "imageUrl": "/menu/beef-steak.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 66900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 66900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 66900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Beef Steak",
+          "en": "Beef Steak",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн гол мах, үхрийн чөмөг, хэрээний нүд, грилл ногоо",
+          "en": "Beef tenderloin, bone marrow, capers, grilled vegetables",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-t-bone",
+      "categoryId": "c-steak",
+      "basePrice": 99900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 1228,
+      "imageUrl": "/menu/t-bone.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 99900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 99900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 99900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "T-Bone",
+          "en": "T-Bone",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Фермийн үхрийн мах, чөмөг, бяслагтай сонгино",
+          "en": "Farm beef, bone marrow, cheese-baked onion",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-salmon-steak",
+      "categoryId": "c-steak",
+      "basePrice": 79900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 485,
+      "imageUrl": "/menu/salmon-steak.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 79900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Salmon",
+          "en": "Salmon",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Цөцгийн тосоор амталсан нухаш, хэрээний нүд, цагаан дарсны сүмс",
+          "en": "Butter mash, capers, white wine sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-pineapple-chicken",
+      "categoryId": "c-main-course",
+      "basePrice": 40900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 891,
+      "imageUrl": "/menu/pineapple-chicken.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 40900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 40900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 40900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Pineapple Chicken",
+          "en": "Pineapple Chicken",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахиан мах, ханборгоцой, сармисан төмс, мөөгний сүмс, ногооны салат",
+          "en": "Chicken, pineapple, garlic potato, mushroom sauce, salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-chicken-margherita",
+      "categoryId": "c-main-course",
+      "basePrice": 44900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 790,
+      "imageUrl": "/menu/chicken-margherita.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 44900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Chicken Margherita",
+          "en": "Chicken Margherita",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахианы цээж мах, нухаш, ногооны хачир",
+          "en": "Chicken breast, mash, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-chicken-leg",
+      "categoryId": "c-main-course",
+      "basePrice": 38900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 644,
+      "imageUrl": "/menu/chicken-leg.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 38900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Chicken Leg",
+          "en": "Chicken Leg",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахианы мөч, шарсан төмс, чихэрлэг чили сүмс",
+          "en": "Chicken leg, fries, sweet chilli sauce",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-tilapia-fish",
+      "categoryId": "c-main-course",
+      "basePrice": 59900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 612,
+      "imageUrl": "/menu/tilapia-fish.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 59900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tilapia Fish",
+          "en": "Tilapia Fish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Цөцгийн тосоор амталсан төмсний нухаш, ногооны хачир",
+          "en": "Butter potato mash, vegetable garnish",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-beef-tenderloin-risotto",
+      "categoryId": "c-main-course",
+      "basePrice": 65900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 1290,
+      "imageUrl": "/menu/beef-tenderloin-risotto.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 65900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 65900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 65900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Beef Tenderloin Risotto",
+          "en": "Beef Tenderloin Risotto",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн гол мах, рисотто будаа, сармисан талх",
+          "en": "Beef tenderloin, risotto, garlic bread",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-crispy-sweet-chicken",
+      "categoryId": "c-share-food",
+      "basePrice": 129900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": 2614,
+      "imageUrl": "/menu/crispy-sweet-chicken.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 129900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 129900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 129900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Бүрж шарсан тахиа",
+          "en": "Crispy & Sweet Chicken (2-3 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Чихэрлэг, шаржигнуур тахиа, шинэ ногооны хачир, амталсан будаа",
+          "en": "Sweet crispy chicken, fresh vegetable garnish, seasoned rice",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-meat-platter",
+      "categoryId": "c-share-food",
+      "basePrice": 199900,
+      "isFeatured": true,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": 3880,
+      "imageUrl": "/menu/meat-platter.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 199900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 199900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 199900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Махан цуглуулга",
+          "en": "Meat Platter (4-5 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Адуу, хонь, үхрийн гол мах, гриллдэж шарсан тахиа, гахайн нуруу, зайдас, 3 төрлийн хачир",
+          "en": "Horse, lamb and beef tenderloin, grilled chicken, pork loin, sausage, three garnishes",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-jimbi",
+      "categoryId": "c-share-food",
+      "basePrice": 169900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": 3217,
+      "imageUrl": "/menu/jimbi.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Жимби",
+          "en": "Jimbi (2-3 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Хонины мах, чанасан гурил, ногоо",
+          "en": "Lamb, boiled noodles, vegetables",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-mongolian-food-set",
+      "categoryId": "c-share-food",
+      "basePrice": 149900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": 3283,
+      "imageUrl": "/menu/mongolian-food-set.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 149900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 149900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 149900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Монгол хоолны багц",
+          "en": "Mongolian Food Set (2-3 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн хавирга, хонины мах, бууз, хуушуур, банш, шинэ ногооны салат",
+          "en": "Beef ribs, lamb, buuz, khuushuur, dumplings, fresh salad",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-stewed-beef-ribs",
+      "categoryId": "c-share-food",
+      "basePrice": 169900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": 3684,
+      "imageUrl": "/menu/stewed-beef-ribs.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 169900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Үхрийн чанасан хавирга",
+          "en": "Stewed Beef Ribs (3-4 person)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн хавирга, чанасан гурил, ногоо",
+          "en": "Beef ribs, boiled noodles, vegetables",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-quattro-stagioni",
+      "categoryId": "c-pizza",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Quattro Stagioni",
+          "en": "Quattro Stagioni",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бууцай, мөөг, салями, туна. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "en": "Greens, mushrooms, salami, tuna. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 31900
+        },
+        {
+          "label": "13\"",
+          "price": 54900
+        },
+        {
+          "label": "16\"",
+          "price": 68900
+        }
+      ]
+    },
+    {
+      "id": "mi-tonno-pizza",
+      "categoryId": "c-pizza",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Tonno",
+          "en": "Tonno",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Туна загас, сонгино. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "en": "Tuna, onion. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 31900
+        },
+        {
+          "label": "13\"",
+          "price": 54900
+        },
+        {
+          "label": "16\"",
+          "price": 68900
+        }
+      ]
+    },
+    {
+      "id": "mi-buon-gusto",
+      "categoryId": "c-pizza",
+      "basePrice": 32900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 3,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Buon Gusto",
+          "en": "Buon Gusto",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бөөрөнхий мах, бууцай, өндөг. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "en": "Meatballs, greens, egg. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 32900
+        },
+        {
+          "label": "13\"",
+          "price": 56900
+        },
+        {
+          "label": "16\"",
+          "price": 69900
+        }
+      ]
+    },
+    {
+      "id": "mi-mexico",
+      "categoryId": "c-pizza",
+      "basePrice": 32900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": true,
+      "chefsPick": false,
+      "sortOrder": 4,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Mexico",
+          "en": "Mexico",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Тахиа, гахайн мах, халапено. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "en": "Chicken, pork, jalapeño. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 32900
+        },
+        {
+          "label": "13\"",
+          "price": 56900
+        },
+        {
+          "label": "16\"",
+          "price": 69900
+        }
+      ]
+    },
+    {
+      "id": "mi-salame",
+      "categoryId": "c-pizza",
+      "basePrice": 32900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 5,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Salame",
+          "en": "Salame",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Улаан лоолийн сүмс, салями. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "en": "Tomato sauce, salami. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 32900
+        },
+        {
+          "label": "13\"",
+          "price": 56900
+        },
+        {
+          "label": "16\"",
+          "price": 69900
+        }
+      ]
+    },
+    {
+      "id": "mi-hunnu",
+      "categoryId": "c-pizza",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 6,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Hunnu",
+          "en": "Hunnu",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Үхрийн гол мах, мөөг, өргөст хэмх. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "en": "Beef tenderloin, mushrooms, cucumber. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 31900
+        },
+        {
+          "label": "13\"",
+          "price": 54900
+        },
+        {
+          "label": "16\"",
+          "price": 68900
+        }
+      ]
+    },
+    {
+      "id": "mi-hawaiin",
+      "categoryId": "c-pizza",
+      "basePrice": 32900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 7,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 32900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Hawaiin",
+          "en": "Hawaiin",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ханборгоцой, гахайн утсан мах. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "en": "Pineapple, bacon. 10\" 32.9K · 13\" 56.9K · 16\" 69.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 32900
+        },
+        {
+          "label": "13\"",
+          "price": 56900
+        },
+        {
+          "label": "16\"",
+          "price": 69900
+        }
+      ]
+    },
+    {
+      "id": "mi-margherita-pizza",
+      "categoryId": "c-pizza",
+      "basePrice": 31900,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 8,
+      "kcal": null,
+      "imageUrl": "/menu/pizza.jpg",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 31900,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Margherita",
+          "en": "Margherita",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Моцарелла, чеддар бяслаг. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "en": "Mozzarella, cheddar. 10\" 31.9K · 13\" 54.9K · 16\" 68.9K",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      },
+      "sizes": [
+        {
+          "label": "10\"",
+          "price": 31900
+        },
+        {
+          "label": "13\"",
+          "price": 54900
+        },
+        {
+          "label": "16\"",
+          "price": 68900
+        }
+      ]
+    },
+    {
+      "id": "mi-tiramisu",
+      "categoryId": "c-dessert",
+      "basePrice": 20000,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxmaW5lJTIwZGluaW5nfGVufDB8fHx8MTc4NzE1ODE0NHww&ixlib=rb-4.1.0&q=85",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 20000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 18000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 42000,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Тирамису",
+          "en": "Tiramisu",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Маскарпоне, эспрессо, какао.",
+          "en": "Mascarpone, espresso, cocoa.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-panna-cotta",
+      "categoryId": "c-dessert",
+      "basePrice": 18000,
+      "isFeatured": false,
+      "tags": [
+        "vegetarian"
+      ],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwcGxhdGVkJTIwZm9vZHxlbnwwfHx8fDE3ODcxNTgxMDF8MA&ixlib=rb-4.1.0&q=85",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 18000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 16000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 40000,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Панна котта",
+          "en": "Panna Cotta",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Ваниль цөцгий, жимсний соус.",
+          "en": "Vanilla cream, berry coulis.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-house-red",
+      "categoryId": "c-wine-bar",
+      "basePrice": 15000,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHx3aW5lJTIwc2VydmljZXxlbnwwfHx8fDE3ODcxNTgxMzd8MA&ixlib=rb-4.1.0&q=85",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 15000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": 15000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 30000,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Байшгийн улаан дарс (аяга)",
+          "en": "House Red (glass)",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Аягалж өгөх Италийн улаан дарс.",
+          "en": "Rotating Italian red, by the glass.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    },
+    {
+      "id": "mi-cocktail",
+      "categoryId": "c-wine-bar",
+      "basePrice": 22000,
+      "isFeatured": false,
+      "tags": [],
+      "spicy": false,
+      "chefsPick": false,
+      "sortOrder": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1566417713940-fe7c737a9ef2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxjb2NrdGFpbCUyMGJhcnxlbnwwfHx8fDE3ODcxNTgxMzd8MA&ixlib=rb-4.1.0&q=85",
+      "branchOverrides": [
+        {
+          "branchId": "br-seoul-street",
+          "priceOverride": 22000,
+          "isAvailable": true,
+          "isServed": true
+        },
+        {
+          "branchId": "br-white-gate",
+          "priceOverride": null,
+          "isAvailable": true,
+          "isServed": false
+        },
+        {
+          "branchId": "br-tenger",
+          "priceOverride": 45000,
+          "isAvailable": true,
+          "isServed": true
+        }
+      ],
+      "translations": {
+        "name": {
+          "mn": "Онцлох коктейль",
+          "en": "Signature Cocktail",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "description": {
+          "mn": "Бармены улирлын бүтээл.",
+          "en": "Bartender's seasonal creation.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        },
+        "translatorNote": ""
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t-1",
+      "branchId": "br-seoul-street",
+      "author": "Bat-Erdene",
+      "rating": 5,
+      "source": "Google",
+      "date": "2025-03-11",
+      "isVisible": true,
+      "translations": {
+        "body": {
+          "mn": "Хөл хөдөлгөөнтэй — 6-р хорооллын хамгийн амттай пицца.",
+          "en": "Busy and buzzing — the pizza is the best in the 6th district.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "t-2",
+      "branchId": "br-seoul-street",
+      "author": "Anna K.",
+      "rating": 4,
+      "source": "Google",
+      "date": "2025-02-02",
+      "isVisible": true,
+      "translations": {
+        "body": {
+          "mn": "Гайхалтай хулд, үдийн цагт хурдан үйлчилгээ.",
+          "en": "Great salmon, quick service at lunch.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "t-3",
+      "branchId": "br-white-gate",
+      "author": "Naran",
+      "rating": 4,
+      "source": "Google",
+      "date": "2025-01-20",
+      "isVisible": true,
+      "translations": {
+        "body": {
+          "mn": "Өдрийн кофе, хурдан хоолны гэрэлтэй газар.",
+          "en": "Bright spot for a daytime coffee and a quick plate.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "t-4",
+      "branchId": "br-tenger",
+      "author": "M. Ganbold",
+      "rating": 5,
+      "source": "Google",
+      "date": "2025-04-05",
+      "isVisible": true,
+      "translations": {
+        "body": {
+          "mn": "Хотыг харсан онцгой үдэшлэгийн зоог.",
+          "en": "Special-occasion dining with a view over the city.",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g-1",
+      "branchId": "br-seoul-street",
+      "category": "interior",
+      "sortOrder": 1,
+      "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Сөүлийн гудамжны танхим",
+          "en": "Seoul Street dining room",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-2",
+      "branchId": "br-seoul-street",
+      "category": "food",
+      "sortOrder": 2,
+      "url": "https://images.unsplash.com/photo-1667473775795-41f69ae72c44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwcGl6emElMjBwYXN0YXxlbnwwfHx8fDE3ODcxNTgxMDZ8MA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Галд шарсан пицца",
+          "en": "Wood-fired pizza",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-3",
+      "branchId": "br-seoul-street",
+      "category": "drinks",
+      "sortOrder": 3,
+      "url": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxjb2NrdGFpbCUyMGJhcnxlbnwwfHx8fDE3ODcxNTgxMzd8MA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Коктейлийн бар",
+          "en": "Cocktail bar",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-4",
+      "branchId": "br-white-gate",
+      "category": "interior",
+      "sortOrder": 1,
+      "url": "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Цагаан хаалга өдрийн танхим",
+          "en": "White Gate daytime room",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-5",
+      "branchId": "br-white-gate",
+      "category": "food",
+      "sortOrder": 2,
+      "url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwcGxhdGVkJTIwZm9vZHxlbnwwfHx8fDE3ODcxNTgxMDF8MA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Үдийн хоол",
+          "en": "Lunch plate",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-6",
+      "branchId": "br-tenger",
+      "category": "interior",
+      "sortOrder": 1,
+      "url": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzg3MTU4MTM3fDA&ixlib=rb-4.1.0&q=85",
+      "translations": {
+        "alt": {
+          "mn": "Тэнгэр тансаг зоог",
+          "en": "Tenger fine dining room",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-7",
+      "branchId": "br-tenger",
+      "category": "drinks",
+      "sortOrder": 2,
+      "url": "https://images.pexels.com/photos/8775070/pexels-photo-8775070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "translations": {
+        "alt": {
+          "mn": "Дарсны үйлчилгээ",
+          "en": "Wine service",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    },
+    {
+      "id": "g-8",
+      "branchId": "br-tenger",
+      "category": "food",
+      "sortOrder": 3,
+      "url": "https://images.pexels.com/photos/1327393/pexels-photo-1327393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "translations": {
+        "alt": {
+          "mn": "Норвегийн хулд",
+          "en": "Norwegian salmon plate",
+          "ru": "",
+          "zh": "",
+          "ko": "",
+          "ja": ""
+        }
+      }
+    }
+  ]
+}

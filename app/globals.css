@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 90 9% 95%;
+    --foreground: 210 8% 9%;
+    --card: 60 6% 99%;
+    --card-foreground: 210 8% 9%;
+    --popover: 60 6% 99%;
+    --popover-foreground: 210 8% 9%;
+    --primary: 210 8% 12%;
+    --primary-foreground: 90 9% 96%;
+    --secondary: 96 8% 90%;
+    --secondary-foreground: 210 8% 12%;
+    --muted: 96 8% 90%;
+    --muted-foreground: 210 6% 38%;
+    --accent: 96 8% 88%;
+    --accent-foreground: 210 8% 12%;
+    --destructive: 0 72% 42%;
+    --destructive-foreground: 90 9% 96%;
+    --border: 96 8% 82%;
+    --input: 96 8% 82%;
+    --ring: 210 8% 20%;
+    --radius: 0.4rem;
+
+    /* Brand accent — retinted per branch by JS (basil / ochre / barolo) */
+    --accent-color: #2F5D4B;
+    --accent-contrast: #F2F3F0;
+    --accent-soft: rgba(47, 93, 75, 0.10);
+
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  [data-locale="zh"] { --font-display: 'Noto Serif SC', serif; --font-body: 'Noto Sans SC', sans-serif; }
+  [data-locale="ja"] { --font-display: 'Noto Serif JP', serif; --font-body: 'Noto Sans JP', sans-serif; }
+  [data-locale="ko"] { --font-display: 'Noto Serif KR', serif; --font-body: 'Noto Sans KR', sans-serif; }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; font-family: var(--font-body); }
+  h1, h2, h3, .font-display { font-family: var(--font-display); }
+}
+
+@layer utilities {
+  .tnum { font-variant-numeric: tabular-nums; }
+  .accent-bg { background-color: var(--accent-color); }
+  .accent-fill { background-color: var(--accent-color); color: var(--accent-contrast); }
+  .accent-text { color: var(--accent-color); }
+  .accent-border { border-color: var(--accent-color); }
+  .accent-soft-bg { background-color: var(--accent-soft); }
+}
+
+/* Colour retint transition — the signature branch-switch moment */
+.retint { transition: background-color .7s ease, color .7s ease, border-color .7s ease, box-shadow .7s ease; }
+
+/* Printed-menu leader dots */
+.leader { flex: 1 1 auto; margin: 0 .6rem; border-bottom: 1px dotted hsl(var(--border)); transform: translateY(-5px); min-width: 1rem; }
+
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .retint { transition: none; }
+  * { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+}
