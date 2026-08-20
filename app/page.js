@@ -676,7 +676,13 @@ function MenuView({ ctx, branch }) {
                 {items.map((i) => {
                   const avail = isAvailable(i, branch.id)
                   return (
-                    <div key={i.id} className={`${avail ? '' : 'opacity-55'}`}>
+                    <div key={i.id} className={`flex gap-4 ${avail ? '' : 'opacity-55'}`}>
+                      {i.imageUrl ? (
+                        <img src={i.imageUrl} alt={tc(i.translations?.name, locale)} loading="lazy" className="mt-1 h-16 w-16 shrink-0 rounded-lg object-cover" />
+                      ) : (
+                        <div className="mt-1 h-16 w-16 shrink-0 rounded-lg bg-muted" />
+                      )}
+                      <div className="min-w-0 flex-1">
                       <div className="flex items-baseline">
                         <span className="font-display text-lg">{tc(i.translations?.name, locale)}</span>
                         {i.spicy ? <Flame className="ml-2 h-4 w-4 shrink-0 text-red-600" /> : null}
@@ -700,6 +706,7 @@ function MenuView({ ctx, branch }) {
                           ))}
                         </div>
                       ) : null}
+                      </div>
                     </div>
                   )
                 })}
