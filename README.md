@@ -68,12 +68,39 @@ git init && git add -A && git commit -m "Gusto site" && git branch -M main
 | `NEXT_PUBLIC_BASE_URL` | `https://gusto.onrender.com` (эхний deploy-ийн дараа) |
 | `DB_NAME` | `gusto` (blueprint-д бэлэн) |
 | `CORS_ORIGINS` | `*` (blueprint-д бэлэн) |
+| `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | Web3Forms access key (доороос үз) |
+| `WEB3FORMS_ACCESS_KEY` | Мөн адил түлхүүр |
 
 **4. Seed.** Тусад нь юу ч ажиллуулах шаардлагагүй — `branches` collection хоосон бол
 API анхны хүсэлт дээр өөрөө seed хийнэ. Гараар дахин seed хийх бол: `yarn seed`.
 
 **5. `NEXT_PUBLIC_BASE_URL`-г тавьсны дараа дахин deploy хий** — энэ хувьсагч build үед
 кодод шингэдэг тул зөвхөн дараагийн build-д нөлөөлнө.
+
+## Захиалгын мэдэгдэл (Web3Forms -> Gmail)
+
+Шинэ ширээний захиалга ирэхэд Gmail рүү мэдэгдэл явна. Тохируулах:
+
+1. [web3forms.com](https://web3forms.com) дээр Gmail хаягаа оруулаад **Access Key** ав
+   (үнэгүй, бүртгэл шаардахгүй — түлхүүр тэр хаяг руу мэйлээр ирнэ).
+2. `.env` (локал) болон Render-ийн Environment дээр `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`
+   **ба** `WEB3FORMS_ACCESS_KEY` хоёуланд нь ижил түлхүүрийг тавь.
+3. Дахин deploy хий — `NEXT_PUBLIC_` хувьсагч build үед кодод шингэдэг тул шинэ build хэрэгтэй.
+
+**Яагаад хоёр хувьсагч вэ?** Эхлээд сервер өөрөө Web3Forms руу илгээхийг оролдоно
+(`WEB3FORMS_ACCESS_KEY`). Web3Forms-ийн урд Cloudflare байдаг бөгөөд сервер талын хүсэлтийг
+заримдаа challenge-дэж хааж мэднэ — тэр тохиолдолд API `notified: false` буцаах ба зочны
+browser өөрөө дахин илгээнэ (`NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`). Ингэснээр хоёр замын
+аль нэг нь ажиллана. Web3Forms-ийн access key нь HTML дотор ил бичигдэхээр зохиогдсон,
+зөвхөн эзний мэйл рүү илгээдэг тул клиентэд байх нь хэвийн.
+
+Мэйлд салбар, огноо, цаг, хүний тоо, зочны нэр, утас, тохиолдол, тэмдэглэл, захиалгын
+дугаар багтана. Түлхүүр тавиагүй бол мэдэгдэл чимээгүй алгасагдаж, захиалга зөвхөн
+`reservations` collection-д хадгалагдана. Мэйл явахгүй болсон ч зочны захиалга
+**амжилттай хэвээр** — алдааг зөвхөн server log-д бичнэ.
+
+Мэдэгдэл нь Web3Forms-ийн серверээр дамждаг тул зочны нэр/утас гуравдагч талаар
+дамжина гэдгийг анхаар.
 
 ### Анхаарах зүйлс
 

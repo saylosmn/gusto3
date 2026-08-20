@@ -23,6 +23,9 @@ import {
 /* ------------------------------------------------------------------ helpers */
 const LOCALE_CODES = LOCALES.map((l) => l.code)
 const SHARED_PAGES = ['branches', 'about', 'contact']
+// Web3Forms access key — сервер мэйл явуулж чадаагүй үед browser-аас дахин илгээхэд
+// ашиглана. Энэ түлхүүр нээлттэй байхаар зохиогдсон бөгөөд зөвхөн эзний хаяг руу илгээнэ.
+const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || ''
 const HERO_IMG = 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxmaW5lJTIwZGluaW5nfGVufDB8fHx8MTc4NzE1ODE0NHww&ixlib=rb-4.1.0&q=85'
 const WINE_IMG = 'https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHx3aW5lJTIwc2VydmljZXxlbnwwfHx8fDE3ODcxNTgxMzd8MA&ixlib=rb-4.1.0&q=85'
 
@@ -743,6 +746,16 @@ function ReserveView({ ctx, branch }) {
         toast.error(t(map[data.error] || 'err.generic'))
       } else {
         setDone(data)
+        // Сервер талаас мэйл явуулж чадаагүй бол (Cloudflare challenge гэх мэт)
+        // browser-аасаа дахин оролдоно. Access key нь Web3Forms-ийн зохиомжоор
+        // нээлттэй байхаар хийгдсэн тул клиентэд байх нь аюулгүй.
+        if (!data.notified && data.notify && WEB3FORMS_KEY) {
+          fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ access_key: WEB3FORMS_KEY, ...data.notify }),
+          }).catch(() => {})
+        }
       }
     } catch (err) { toast.error(t('err.generic')) }
     setSubmitting(false)

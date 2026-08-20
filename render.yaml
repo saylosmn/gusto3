@@ -32,3 +32,11 @@ services:
       # CORS-г нээлттэй үлдээх бол "*", эсвэл өөрийн домэйнээ бич.
       - key: CORS_ORIGINS
         value: "*"
+      # Web3Forms access key — шинэ захиалгыг Gmail рүү мэдэгдэнэ.
+      # https://web3forms.com дээр Gmail хаягаа оруулаад үнэгүй ав.
+      # Хоёуланд нь ИЖИЛ түлхүүрийг тавь. NEXT_PUBLIC_-ийнх build үед кодод
+      # шингэдэг тул түүнийг тавьсны дараа заавал дахин deploy хий.
+      - key: NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
+        sync: false
+      - key: WEB3FORMS_ACCESS_KEY
+        sync: false

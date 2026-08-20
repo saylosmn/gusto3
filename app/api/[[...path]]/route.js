@@ -67,6 +67,62 @@ function nowUB() {
 }
 function toMin(hhmm) { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m }
 
+// --- Web3Forms: шинэ ширээний захиалгыг Gmail рүү мэдэгдэх ---
+// Түлхүүр тавиагүй бол чимээгүй алгасна (захиалга DB-д хэвээр хадгалагдана).
+// Web3Forms-ийн өмнө Cloudflare байдаг тул сервер талын хүсэлтийг заримдаа
+// challenge-дэж болзошгүй — тэр тохиолдолд клиент browser-аасаа дахин илгээнэ.
+const OCCASION_MN = {
+  none: '—', birthday: 'Төрсөн өдөр', anniversary: 'Ой', business: 'Ажил хэрэг',
+  date: 'Болзоо', celebration: 'Баяр ёслол',
+}
+
+function web3formsKey() {
+  return process.env.WEB3FORMS_ACCESS_KEY || process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || ''
+}
+
+// Мэйлийн талбаруудыг бэлдэнэ (access_key-гүй). Клиент дахин илгээх үед
+// ижил формат гарахын тулд энэ нэг л газраас үүснэ.
+function buildMailFields(reservation, branch, locale = 'mn') {
+  const branchName =
+    branch?.translations?.name?.[locale] || branch?.translations?.name?.mn || branch?.slug || reservation.branchId
+  const stamp = nowUB()
+  return {
+    subject: `Шинэ захиалга · ${branchName} · ${reservation.date} ${reservation.time} · ${reservation.partySize} хүн`,
+    from_name: 'Gusto вэбсайт',
+    botcheck: '',
+    // Утасны мэдэгдэлд эхний мөр нь харагддаг тул нэг мөрийн хураангуйг тэргүүнд тавина.
+    message: `${branchName} · ${reservation.date} ${reservation.time} · ${reservation.partySize} хүн · ${reservation.name} · ${reservation.phone}`,
+    'Салбар': branchName,
+    'Огноо': reservation.date,
+    'Цаг': reservation.time,
+    'Хүний тоо': String(reservation.partySize),
+    'Зочны нэр': reservation.name,
+    'Утас': reservation.phone,
+    'Тохиолдол': OCCASION_MN[reservation.occasion] || reservation.occasion,
+    'Тэмдэглэл': reservation.notes || '—',
+    'Зочны хэл': reservation.guestLocale,
+    'Захиалгын дугаар': reservation.id,
+    'Хүлээн авсан (УБ цагаар)': `${stamp.date} ${stamp.time}`,
+  }
+}
+
+async function notifyWeb3Forms(fields) {
+  const accessKey = web3formsKey()
+  if (!accessKey) return false
+  const res = await fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ access_key: accessKey, ...fields }),
+    // Богино timeout — Cloudflare-т хаагдвал зочныг удаан хүлээлгэхгүй,
+    // клиент талын нөөц зам ажиллана.
+    signal: AbortSignal.timeout(4000),
+  })
+  if (!res.ok) throw new Error(`Web3Forms ${res.status}`)
+  const data = await res.json().catch(() => ({}))
+  if (!data.success) throw new Error(data.message || 'Web3Forms rejected')
+  return true
+}
+
 async function handleRoute(request, { params }) {
   const { path = [] } = await params
   const route = `/${(path || []).join('/')}`
@@ -163,8 +219,26 @@ async function handleRoute(request, { params }) {
         createdAt: new Date().toISOString(),
       }
       await database.collection('reservations').insertOne(reservation)
+
+      // Gmail руу мэдэгдэх. Мэйл амжилтгүй болсон ч захиалга DB-д хадгалагдсан
+      // тул зочинд алдаа буцаахгүй — лог үлдээгээд клиентэд дахин оролдох боломж өгнө.
+      const mailFields = buildMailFields(reservation, branch, reservation.guestLocale)
+      let notified = false
+      try {
+        notified = await notifyWeb3Forms(mailFields)
+      } catch (mailErr) {
+        console.error('Web3Forms notify failed:', mailErr?.message || mailErr)
+      }
+
       // Never expose reservation lists / other guests' PII from public endpoints.
-      return cors(NextResponse.json({ id: reservation.id, status: 'requested', phone: branch.phone }))
+      // `notify` бол зочны өөрийнх нь оруулсан мэдээлэл — өөр зочны PII энд байхгүй.
+      return cors(NextResponse.json({
+        id: reservation.id,
+        status: 'requested',
+        phone: branch.phone,
+        notified,
+        ...(notified ? {} : { notify: mailFields }),
+      }))
     }
 
     return cors(NextResponse.json({ error: `Route ${route} not found` }, { status: 404 }))
